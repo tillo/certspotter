@@ -11,11 +11,3 @@ ignore:
     package:
       name: ncurses-bin
       type: deb
-  - vulnerability: CVE-2026-5435
-    package:
-      name: libc-bin
-      type: deb
-  - vulnerability: CVE-2026-5435
-    package:
-      name: libc6
-      type: deb
