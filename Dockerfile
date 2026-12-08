@@ -23,7 +23,7 @@ ARG CERTSPOTTER_VERSION=0.26.2
 # renovate: datasource=go depName=golang.org/x/crypto
 ARG XCRYPTO_VERSION=v0.60.0
 # renovate: datasource=go depName=golang.org/x/net
-ARG XNET_VERSION=v0.63.0
+ARG XNET_VERSION=v0.64.0
 # renovate: datasource=go depName=golang.org/x/text
 ARG XTEXT_VERSION=v0.44.0
 
